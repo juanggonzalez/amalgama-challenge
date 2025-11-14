@@ -1,0 +1,14 @@
+{
+  "name": "army-modeling-exercise",
+  "version": "1.0.0",
+  "description": "Army modeling exercise - Unit training, transformation and battles",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["army", "modeling", "exercise"],
+  "author": "",
+  "license": "ISC"
+}
